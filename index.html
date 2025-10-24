@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">AL-HILAL</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a href="#menu" class="btn btn-accent btn-lg">Explore Menu</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a href="#contact" class="btn btn-accent px-4 py-2">Reserve Now</a>
+                    </li>
+                </ul>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="#" data-bs-toggle="modal" data-bs-target="#cartModal">
+                        🛒 Cart (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-section d-flex align-items-center">
+        <div class="container text-center text-white">
+            <h1 class="display-3 fw-bold">AL-Hilal Restaurant</h1>
+            <p class="lead mb-4">Taste That Feels Like Home</p>
+            <a href="#menu" class="btn btn-warning btn-lg px-4 py-2 fw-bold">View Menu</a>
+        </div>
+    </header>
+    <!-- ABOUT -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=900&q=60"
+                        class="img-fluid rounded shadow" alt="Restaurant Interior">
+                </div>
+
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">About Us</h2>
+                    <p class="text-muted fs-5">
+                        We are a family-owned restaurant dedicated to serving authentic and flavorful dishes made with
+                        love. Our recipes combine traditional tastes with a touch of modern flair, creating a warm and
+                        unforgettable dining experience.
+                    </p>
+                    <p class="text-muted">
+                        Whether you're here for a family gathering, a casual meal, or a special celebration, we make
+                        sure every moment is filled with comfort, taste, and hospitality.
+                    </p>
+                    <a href="#menu" class="btn btn-dark px-4 py-2">View Menu</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- MENU -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Our Menu</h2>
+                <p class="text-muted">Fresh. Authentic. Traditional.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Item 1 -->
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100 d-flex flex-column">
+                        <img src="https://www.teaforturmeric.com/wp-content/uploads/2019/08/Pakistani-Chicken-Karahi-3.jpg"
+                            class="card-img-top menu-img" alt="Chicken Karahi">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Chicken Karahi</h5>
+                            <p class="card-text text-muted">Traditional taste, cooked fresh in desi style.</p>
+                            <p class="fw-bold text-dark mb-2">Rs. 1200</p>
+                            <a href="#" class="btn btn-warning fw-bold mt-auto add-to-cart" data-name="Chicken Karahi"
+                                data-price="1200">
+                                Add to Cart
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100 d-flex flex-column">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxAOW7aTEqMA8kpWO2iaDA85jZoZf2LGqLJA&s"
+                            class="card-img-top menu-img" alt="Beef Biryani">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Beef Biryani</h5>
+                            <p class="card-text text-muted">Premium beef with traditional Karachi spices.</p>
+                            <p class="fw-bold text-dark mb-2">Rs. 350</p>
+                            <a href="#" class="btn btn-warning fw-bold mt-auto add-to-cart" data-name="Beef Biryani"
+                                data-price="350">
+                                Add to Cart
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100 d-flex flex-column">
+                        <img src="https://untoldrecipesbynosheen.com/wp-content/uploads/2025/02/chapli-kabab-featured.jpg"
+                            class="card-img-top menu-img" alt="Chapli Kabab">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Chapli Kabab</h5>
+                            <p class="card-text text-muted">Juicy, spicy, and cooked to perfection.</p>
+                            <p class="fw-bold text-dark mb-2">Rs. 220 (each)</p>
+                            <a href="#" class="btn btn-warning fw-bold mt-auto add-to-cart" data-name="Chapli Kabab"
+                                data-price="220">
+                                Add to Cart
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SPECIAL DISH -->
+    <section class="py-5" style="background-color: #f9f4ef;">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://static.tossdown.com/images/00216257-65ed-44fe-9834-9fe3a7210663.webp"
+                        class="img-fluid rounded shadow" alt="Special BBQ Platter">
+                </div>
+
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Our Signature Special BBQ Platter</h2>
+                    <p class="text-muted fs-5">
+                        A premium selection of charcoal-grilled chicken, seekh kababs, mutton boti, and tikka — served
+                        with fresh naan, raita, and chutney.
+                    </p>
+                    <p class="text-dark fw-bold fs-4">Rs. 2,400</p>
+                    <a href="#contact" class="btn btn-dark px-4 py-2">Reserve Now</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- TESTIMONIALS -->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">What Our Guests Say</h2>
+
+            <div class="row g-4">
+
+                <!-- Review 1 -->
+                <div class="col-md-4">
+                    <div class="p-4 shadow-sm rounded bg-white h-100">
+                        <p class="text-muted fst-italic">"Zaiqa bilkul ghar jaisa. Masalon ka balance perfect. Har dafa
+                            khushbu se hi bhookh lag jati hai."</p>
+                        <h6 class="fw-bold mt-3">- Ahmed Khan</h6>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="col-md-4">
+                    <div class="p-4 shadow-sm rounded bg-white h-100">
+                        <p class="text-muted fst-italic">"Family ke sath bethne ka maza hi alag hai. Khidmat aur taste
+                            dono lajawab."</p>
+                        <h6 class="fw-bold mt-3">- Saima Baloch</h6>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="col-md-4">
+                    <div class="p-4 shadow-sm rounded bg-white h-100">
+                        <p class="text-muted fst-italic">"BBQ platter top class. Narm gosht, masalay mehal, aur bilkul
+                            fresh. Bohat maza aya!"</p>
+                        <h6 class="fw-bold mt-3">- Imran Malik</h6>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- RESERVATION -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4">Reserve Your Table</h2>
+            <p class="text-muted text-center mb-5">Book your visit in advance and enjoy a warm dining experience.</p>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+
+                    <form class="p-4 shadow rounded bg-light">
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Phone Number</label>
+                            <input type="text" class="form-control" placeholder="03XX-XXXXXXX">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Number of People</label>
+                            <input type="number" class="form-control" min="1" max="20" placeholder="e.g., 4">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Date</label>
+                            <input type="date" class="form-control">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Time</label>
+                            <input type="time" class="form-control">
+                        </div>
+
+                        <button class="btn btn-accent w-100 py-2">Reserve Now</button>
+
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="scroll-indicator text-white fw-bold mt-5">
+        ↓ Scroll to explore
+    </div>
+
+    <div class="modal fade" id="cartModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Your Order</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <ul id="cart-items" class="list-group"></ul>
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <strong>Total:</strong>
+                        <span id="total-price" class="fw-bold">Rs. 0</span>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-success w-100 fw-bold">Checkout</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

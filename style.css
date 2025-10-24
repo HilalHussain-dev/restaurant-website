@@ -1,0 +1,86 @@
+ :root {
+    --accent: #c49a6c;
+  }
+
+  .navbar {
+    background-color: #3b2a20 !important;
+  }
+
+  .navbar-brand, .nav-link {
+    color: #f8f8f8 !important;
+    font-weight: 500;
+  }
+
+  .nav-link:hover {
+    color: var(--accent) !important;
+  }
+
+  .btn-accent {
+    background-color: var(--accent);
+    color: #fff;
+    border: none;
+  }
+
+  .btn-accent:hover {
+    background-color: #aa8254;
+  }
+  .menu-img {
+  height: 260px; /* adjust if needed */
+  object-fit: cover;
+}   
+
+  h2.fw-bold {
+    color: #3b2a20;
+  }
+
+  /* Optional: Slightly soften card corners */
+  .card, .rounded {
+    border-radius: 10px;
+  }
+  .hero-section {
+  background: url("https://t4.ftcdn.net/jpg/02/84/46/89/360_F_284468940_1bg6BwgOfjCnE3W0wkMVMVqddJgtMynE.jpg") center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+}
+.menu-img {
+  height: 230px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 6px 6px 0 0;
+}
+
+
+.card {
+  background-color: #fff;
+  color: #111;
+}
+
+.card .text-muted {
+  color: #666 !important;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* dark overlay */
+}
+.scroll-indicator {
+  animation: fadeInOut 1.5s infinite;
+  opacity: 0.8;
+}
+
+@keyframes fadeInOut {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+
+  footer {
+    background-color: #3b2a20 !important;
+  }
